@@ -24,7 +24,15 @@ Five different classifiers were evaluated and compared.
     * **Linear Decision Boundaries**: Decision Trees split data using axis-parallel lines. This is insufficient for IMU data, which involves complex, non-linear relationships between multiple axes that are better captured by non-linear models like MLP or SVM.
     * **High Bias**: By ignoring the majority of the 45 features, the model exhibited high bias, failing to capture the subtle nuances between hand-based gestures like 'circle' and 'turnover'.
 
-
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/2c72427a-5bbb-4090-8998-faedf53e2283" width="100%"></td>
+    <td><img src="https://github.com/user-attachments/assets/1c131903-71a9-4fea-8485-a1cafbbf38bc" width="100%" /></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/80e655f2-8a5d-493c-a6fa-26ba83fe48fc width="100%" /></td>
+  </tr>
+</table>
 
 ### 3.2 Random Forest
 * **Analysis**: Optimized using a combination of 200 estimators and a depth of 8. Features like `ay_max` and `pitch_max` served as key indicators.
