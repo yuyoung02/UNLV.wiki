@@ -30,7 +30,7 @@ Five different classifiers were evaluated and compared.
     <td><img src="https://github.com/user-attachments/assets/1c131903-71a9-4fea-8485-a1cafbbf38bc" width="100%" /></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/80e655f2-8a5d-493c-a6fa-26ba83fe48fc width="100%" /></td>
+    <td><img src="https://github.com/user-attachments/assets/80e655f2-8a5d-493c-a6fa-26ba83fe48fc" width="100%" /></td>
   </tr>
 </table>
 
