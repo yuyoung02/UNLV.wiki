@@ -5,6 +5,7 @@ The objective of this practical session is to collect data for five motions of p
 
 ## 2. Data Collection & Preprocessing
 * **Collection Code**: `IMU_SD_ST_AGEQ.ino`.
+https://github.com/yuyoung02/UNLV/blob/main/20260113/Raw%20Data/IMU_SD_ST_AGEQ.ino
 * **Sensor Configuration**: 100Hz sampling rate with a Low Pass Filter ($\alpha=0.2$) applied to extract smoothed data.
 * **Collected Motions**: A total of 5 actions (walking, circle, handShaking, updown, turnover).
 * **Dataset Construction**: Collected CSV files were processed in a Python workspace, extracting features through windowing to create a 45-dimensional feature vector.
