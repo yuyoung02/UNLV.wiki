@@ -9,6 +9,9 @@ The objective of this practical session is to collect data for five motions of p
 * **Collected Motions**: A total of 5 actions (walking, circle, handShaking, updown, turnover).
 * **Dataset Construction**: Collected CSV files were processed in a Python workspace, extracting features through windowing to create a 45-dimensional feature vector.
 
+![IMG_4299](https://github.com/user-attachments/assets/115e0244-ec04-4092-8444-7c9068595be9)
+
+
 ## 3. Algorithm Evaluation
 Five different classifiers were evaluated and compared.
 
