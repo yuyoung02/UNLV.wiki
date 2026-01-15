@@ -110,9 +110,9 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 - Also provides interpretability via feature importance / tree visualization.
 
 **Figures**
+<img src="https://github.com/user-attachments/assets/8e6b79c8-6f22-4ada-86bf-83b8ad63b8a9" style="width:50%; height:auto;" />
+<img src="https://github.com/user-attachments/assets/2fb51306-9cce-4379-809c-d766634b4bd7" style="width:50%; height:auto;" />
 <img src="https://github.com/user-attachments/assets/40567c9d-fb98-4b36-a654-296b77029e79" style="width:100%; height:auto;" />
-<img src="https://github.com/user-attachments/assets/8e6b79c8-6f22-4ada-86bf-83b8ad63b8a9" style="width:100%; height:auto;" />
-<img src="https://github.com/user-attachments/assets/2fb51306-9cce-4379-809c-d766634b4bd7" style="width:100%; height:auto;" />
 
 ---
 
