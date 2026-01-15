@@ -65,7 +65,7 @@ Five different classifiers were trained and evaluated on the same dataset and sp
 - Tuned `max_depth` by validation **log loss**
 - Best depth found near **very shallow depth** (e.g., `max_depth=1`)
 
-**Result**
+**Result (Test Set)**
 - **Accuracy: 0.41346153846153844(41.3%)** (lowest among all models)
 - **Precision: 0.25121951219512195**
 - **Recall   : 0.4**
@@ -122,9 +122,13 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 - Best combination used:
   - `n_estimators=200`, `max_depth=8` (as described)
 
-**Result**
-- **Test accuracy: 95.2%**
-- Very stable, strong generalization
+**Result (Test Set)**
+- **Accuracy : 0.9519230769230769 (95.2%)**
+- **Precision: 0.9568181818181818**
+- **Recall   : 0.9514285714285714**
+- **F1-score : 0.951231925968768**
+- **Log Loss : 0.27447106606839206**
+- **Very stable, strong generalization**
 
 **Interpretation**
 - Ensemble of many trees reduces overfitting risk compared to one tree.
@@ -157,8 +161,12 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 - Best parameters:
   - **C = 10**, **gamma = 'scale'**
 
-**Result**
-- **Test accuracy: 95.2%** (tied with Random Forest)
+**Result (Test Set)**
+- **Accuracy : 0.9519230769230769 95.2%** (tied with Random Forest)
+- **Precision: 0.958**
+- **Recall   : 0.950952380952381**
+- **F1-score : 0.9520823798627003**
+- **Log Loss : 0.17583548018460313**
 
 **Interpretation**
 - RBF kernel makes curved/non-linear boundaries → good for IMU patterns.
@@ -189,8 +197,11 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 - Learns complex non-linear relationships from 45D features
 - Architecture (as you used): hidden layers such as (64, 32)
 
-**Result**
-- **Test accuracy: 99.6%** (best performance)
+**Result (Test Set)**
+- **Accuracy: 0.9960 (99.6%) (best performance)**
+- **Precision: 0.9960**
+- **Recall: 0.9960**
+- **F1 Score: 0.9960**
 
 **Interpretation**
 - Neural networks can combine many IMU features at once.
@@ -223,8 +234,11 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 - Best validation log loss around **epoch ~116**
 - Includes early stopping logic (patience)
 
-**Result**
-- **Test accuracy: 94.2%**
+**Result (Test Set)**
+- **Accuracy : 0.9423076923076923 (94.2%)**
+- **Precision: 0.9488095238095239**
+- **Recall   : 0.9414285714285715**
+- **F1-score : 0.9414921341114342**
 
 **Interpretation**
 - Also strong, but slightly lower than RF/SVM/MLP.
