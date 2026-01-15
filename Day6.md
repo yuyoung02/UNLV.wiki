@@ -29,6 +29,7 @@ In today’s class, we collected motion data using the **IMU (accelerometer + gy
 **Raw/Smoothed data files (saved as CSV)**
 
 [Raw data](https://github.com/yuyoung02/UNLV/tree/main/20260113/Raw%20Data)
+
 <img width=80% src="https://github.com/user-attachments/assets/115e0244-ec04-4092-8444-7c9068595be9" />
 
 ---
