@@ -63,7 +63,7 @@ Five different classifiers were trained and evaluated on the same dataset and sp
 **Result**
 - **Test accuracy: ~41.3%** (lowest among all models)
 
-**Why performance was low (easy interpretation)**
+**Why performance was low **
 - **Underfitting**: shallow tree cannot represent complex IMU patterns.
 - **Too simple decision boundary**: relies on 1–2 features to separate 5 motions.
 - **High bias**: ignores most of the 45D feature space → cannot distinguish similar hand motions.
@@ -72,6 +72,24 @@ Five different classifiers were trained and evaluated on the same dataset and sp
 <img width=100% alt="decision_tree_dt" src="https://github.com/user-attachments/assets/abee44ef-177d-47a2-b61c-59557a910670" />
 <img width=100% alt="logloss_dt_vs_depth" src="https://github.com/user-attachments/assets/84da7ecc-f9c5-4d82-a7ca-0177f9c62f8e" />
 <img width=100% alt="roc_auc_dt_test" src="https://github.com/user-attachments/assets/40550690-0fcf-43e8-9b01-9c11aba60622" />
+
+---
+
+### Additional Hypothesis on Low Decision Tree Performance
+
+One important factor affecting the low accuracy of the Decision Tree model is the **data collection condition**.
+
+- The **walking motion** was recorded while standing and involved full-body movement.
+- The other four motions (`circle`, `handShaking`, `turnover`, `updown`) were recorded while **sitting and moving only the hand**.
+
+As a result:
+- IMU signals for walking show significantly larger magnitude and clearer patterns.
+- Hand-based motions share very similar signal ranges and distributions.
+
+This makes it easy for a shallow Decision Tree to separate **walking vs. non-walking**,  
+but very difficult to further distinguish among the four hand motions using simple axis-aligned splits.
+
+Therefore, the low performance of the Decision Tree is partly due to the **imbalance in motion dynamics caused by different data collection postures**, rather than model weakness alone.
 
 ---
 
@@ -177,33 +195,33 @@ Five different classifiers were trained and evaluated on the same dataset and sp
 
 ---
 
-### 4.2 Final Conclusion (easy interpretation)
+### 4.2 Final Conclusion
 
-- IMU motion classification needs models that handle **non-linear, high-dimensional patterns**.
-- A simple Decision Tree fails because one split cannot represent complex motion signatures.
-- Random Forest and SVM are strong “high-accuracy + stable” choices.
-- **MLP achieved the highest accuracy (99.6%)**, showing that neural networks learn subtle differences between gestures best.
+This experiment demonstrated that IMU-based motion classification requires models capable of handling **non-linear, high-dimensional temporal patterns** derived from multi-axis sensor data.
 
-**Final recommendation**
-- If the goal is **maximum accuracy** → **MLP NN**
-- If you need **stable + interpretable model** → **Random Forest**
-- If you want **compact strong classifier** → **SVM (RBF)**
+- The **Decision Tree (DT)** showed the lowest performance because its rule-based, axis-aligned splitting strategy is too simplistic for complex IMU signals.  
+  Since walking data were collected in a standing posture while the other gestures were recorded in a seated position using mainly hand motions, DT easily separated walking but failed to distinguish subtle hand-based movements, leading to severe underfitting.
+
+- **Random Forest (RF)** improved performance significantly by aggregating multiple decision trees.  
+  This ensemble approach reduced variance and captured interactions between multiple features such as acceleration magnitude and orientation changes.  
+  RF also provided interpretable feature importance, making it a robust and reliable model.
+
+- **Support Vector Machine (SVM) with an RBF kernel** achieved similarly high accuracy by forming non-linear decision boundaries in the feature space.  
+  The kernel trick enabled effective separation of motion classes after window-based feature extraction, though interpretability remained limited.
+
+- The **MLP Neural Network (MLP)** achieved the highest accuracy (**99.6%**), demonstrating superior ability to learn complex, non-linear relationships across all 45 extracted features.  
+  By jointly modeling accelerometer, gyroscope, and orientation signals, the MLP effectively captured subtle differences between hand gestures that other models struggled to separate.
+
+- The **MLP with explicit Backpropagation training (MLPBP)** also showed strong performance (**94.2% accuracy**).  
+  Although slightly lower than the standard MLP, MLPBP provided valuable insight into the learning dynamics through **log-loss curves and epoch-wise convergence analysis**.  
+  Minor confusion between similar hand gestures (e.g., *turnover* vs. *updown*) indicates sensitivity to overlapping motion patterns, but overall performance confirms its effectiveness as a non-linear classifier.
+
+**Final Recommendation**
+
+- If the primary goal is **maximum classification accuracy** → **MLP Neural Network**
+- If both **training behavior analysis and stable performance** are important → **MLPBP Neural Network**
+- If a balance between **accuracy, robustness, and interpretability** is required → **Random Forest**
+- If a **compact yet powerful non-linear classifier** is needed → **SVM (RBF kernel)**
+- **Decision Tree** is suitable only as a **baseline reference model** for IMU motion classification
 
 ---
-
-## 5. Tools Used
-
-- **Hardware**: M5Stack Core2 (IMU)
-- **Firmware**: `IMU_SD_ST_AGEQ.ino`
-- **Python Libraries**
-  - NumPy, Pandas
-  - Scikit-learn (DT, RF, SVM, MLP)
-  - Matplotlib (plots)
-
----
-
-## 6. Future Work
-
-- Add more motion classes and test generalization.
-- Try feature normalization + feature selection for lighter models.
-- Evaluate real-time inference feasibility on embedded hardware.
