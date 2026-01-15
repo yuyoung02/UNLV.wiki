@@ -27,7 +27,7 @@ In today’s class, we collected motion data using the **IMU (accelerometer + gy
   - `walking`, `circle`, `handShaking`, `updown`, `turnover`
 
 **Raw/Smoothed data files (saved as CSV)**
-<img src="https://github.com/user-attachments/assets/115e0244-ec04-4092-8444-7c9068595be9" style=width:80%; height:auto;"/>
+<img width=80% src="https://github.com/user-attachments/assets/115e0244-ec04-4092-8444-7c9068595be9" />
 
 ---
 
@@ -69,10 +69,9 @@ Five different classifiers were trained and evaluated on the same dataset and sp
 - **High bias**: ignores most of the 45D feature space → cannot distinguish similar hand motions.
 
 **Figures**
-<img width=100% alt="decision_tree_dt" src="https://github.com/user-attachments/assets/abee44ef-177d-47a2-b61c-59557a910670" />
-<img width=100% alt="logloss_dt_vs_depth" src="https://github.com/user-attachments/assets/84da7ecc-f9c5-4d82-a7ca-0177f9c62f8e" />
-<img width=100% alt="roc_auc_dt_test" src="https://github.com/user-attachments/assets/40550690-0fcf-43e8-9b01-9c11aba60622" />
-
+<img width=50% alt="logloss_dt_vs_depth" src="https://github.com/user-attachments/assets/84da7ecc-f9c5-4d82-a7ca-0177f9c62f8e" />
+<img width=50% alt="roc_auc_dt_test" src="https://github.com/user-attachments/assets/40550690-0fcf-43e8-9b01-9c11aba60622" />
+<img width=50% alt="decision_tree_dt" src="https://github.com/user-attachments/assets/abee44ef-177d-47a2-b61c-59557a910670" />
 ---
 
 ### Additional Hypothesis on Low Decision Tree Performance
@@ -110,9 +109,9 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 - Also provides interpretability via feature importance / tree visualization.
 
 **Figures**
-<img src="https://github.com/user-attachments/assets/8e6b79c8-6f22-4ada-86bf-83b8ad63b8a9" style="width:50%; height:auto;" />
-<img src="https://github.com/user-attachments/assets/2fb51306-9cce-4379-809c-d766634b4bd7" style="width:50%; height:auto;" />
-<img src="https://github.com/user-attachments/assets/40567c9d-fb98-4b36-a654-296b77029e79" style="width:100%; height:auto;" />
+<img  width=50% src="https://github.com/user-attachments/assets/8e6b79c8-6f22-4ada-86bf-83b8ad63b8a9" />
+<img  width=50% src="https://github.com/user-attachments/assets/2fb51306-9cce-4379-809c-d766634b4bd7"/>
+<img  width=50% src="https://github.com/user-attachments/assets/40567c9d-fb98-4b36-a654-296b77029e79"/>
 
 ---
 
@@ -131,9 +130,9 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 - Works especially well when classes are separable in feature space.
 
 **Figures**
-<img src="https://github.com/user-attachments/assets/fda93aca-849c-41be-b630-0c180f46fd84" style="width:100%; height:auto;" />
-<img src="https://github.com/user-attachments/assets/7f192583-4a4d-4a62-b203-15684f45a10d" style="width:100%; height:auto;" />
-<img src="https://github.com/user-attachments/assets/88ad4c05-981e-4afa-b00e-0136a9a32fcf" style="width:100%; height:auto;" />
+<img width=50% src="https://github.com/user-attachments/assets/fda93aca-849c-41be-b630-0c180f46fd84"/>
+<img width=50% src="https://github.com/user-attachments/assets/7f192583-4a4d-4a62-b203-15684f45a10d"/>
+<img width=50% src="https://github.com/user-attachments/assets/88ad4c05-981e-4afa-b00e-0136a9a32fcf"width=50%/>
 
 ---
 
@@ -152,9 +151,9 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 - Shows near-perfect ROC-AUC → strong separation among classes.
 
 **Figures**
-<img src="https://github.com/user-attachments/assets/973fd3a9-adbf-42cb-ab21-78e5276f7d1e" style="width:100%; height:auto;" />
-<img src="https://github.com/user-attachments/assets/a7ff5bfb-78b3-46fc-9685-6fc66ce0faf6" style="width:100%; height:auto;" />
-<img src="https://github.com/user-attachments/assets/bb99981c-6382-4acc-a56c-d5b9341b73df" style="width:100%; height:auto;" />
+<img width=50% src="https://github.com/user-attachments/assets/973fd3a9-adbf-42cb-ab21-78e5276f7d1e"/>
+<img width=50% src="https://github.com/user-attachments/assets/a7ff5bfb-78b3-46fc-9685-6fc66ce0faf6"/>
+<img width=50% src="https://github.com/user-attachments/assets/bb99981c-6382-4acc-a56c-d5b9341b73df"/>
 
 ---
 
@@ -174,10 +173,10 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 - Training dynamics (log-loss curve) helps explain where the best epoch occurred.
 
 **Figures**
-<img src="https://github.com/user-attachments/assets/c6e81e97-ffe9-44df-bb23-7945cc67274c" style="width:100%; height:auto;" />
-<img src="https://github.com/user-attachments/assets/9950533c-5016-4bc1-af78-5b615afaa054" style="width:100%; height:auto;" />
-<img src="https://github.com/user-attachments/assets/a293de97-e62f-4c6e-85ea-ce53548555e0" style="width:100%; height:auto;" />
-<img src="https://github.com/user-attachments/assets/4c0e1c42-32cc-43f2-b04c-5f4ccd8954c7" style="width:100%; height:auto;" />
+<img width=50% src="https://github.com/user-attachments/assets/c6e81e97-ffe9-44df-bb23-7945cc67274c"/>
+<img width=50% src="https://github.com/user-attachments/assets/9950533c-5016-4bc1-af78-5b615afaa054"/>
+<img width=50% src="https://github.com/user-attachments/assets/a293de97-e62f-4c6e-85ea-ce53548555e0"/>
+<img width=50% src="https://github.com/user-attachments/assets/4c0e1c42-32cc-43f2-b04c-5f4ccd8954c7"/>
 
 ---
 
