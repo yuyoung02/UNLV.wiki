@@ -27,7 +27,7 @@ In today’s class, we collected motion data using the **IMU (accelerometer + gy
   - `walking`, `circle`, `handShaking`, `updown`, `turnover`
 
 **Raw/Smoothed data files (saved as CSV)**
-<img src="https://github.com/user-attachments/assets/115e0244-ec04-4092-8444-7c9068595be9" style="width:100%; height:auto;"/>
+<img src="https://github.com/user-attachments/assets/115e0244-ec04-4092-8444-7c9068595be9" style="width:80%; height:auto;"/>
 
 ---
 
