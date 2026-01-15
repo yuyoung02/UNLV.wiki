@@ -1,4 +1,4 @@
-# IMU Motion Classification (M5Core2)
+# IMU Motion Classification
 
 ## 1. What was completed in today’s class?
 
