@@ -40,8 +40,11 @@ To convert time-series IMU streams into fixed-length vectors for ML models:
 - **Channels (9)**: `ax, ay, az, gx, gy, gz, roll, pitch, yaw`
 - **Features per channel (5)**:
   - mean, std, min, max, mean-square (msq)
+- **Total window**: 518
 - **Total feature dimension**:  
   - 9 channels × 5 features = **45-dimensional feature vector**
+- **Class :** **'circle'**, **'handShaking'**, **'turnover'**, **'updown'**, **'walking'**
+
 
 **Train/Val/Test split**
 - **60% / 20% / 20%**, stratified split
@@ -61,7 +64,11 @@ Five different classifiers were trained and evaluated on the same dataset and sp
 - Best depth found near **very shallow depth** (e.g., `max_depth=1`)
 
 **Result**
-- **Test accuracy: ~41.3%** (lowest among all models)
+- **Accuracy: 0.41346153846153844(41.3%)** (lowest among all models)
+- **Precision: 0.25121951219512195**
+- **Recall   : 0.4**
+- **F1-score : 0.2815533980582524**
+- **Log Loss : 1.1229353626219387**
 
 **Why performance was low**
 - **Underfitting**: shallow tree cannot represent complex IMU patterns.
