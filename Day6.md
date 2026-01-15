@@ -43,7 +43,6 @@ To convert time-series IMU streams into fixed-length vectors for ML models:
 - **Total window**: 518
 - **Total feature dimension**:  
   - 9 channels × 5 features = **45-dimensional feature vector**
-- **Class :** **'circle'**, **'handShaking'**, **'turnover'**, **'updown'**, **'walking'**
 
 
 **Train/Val/Test split**
