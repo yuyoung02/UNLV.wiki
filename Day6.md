@@ -126,7 +126,7 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 <table>
   <tr>
     <td width="50%">
-      <img src="https://github.com/user-attachments/assets/8e6b79c8-6f22-4ada-86bf-83b8ad63b8a9" />
+      <img src="https://github.com/user-attachments/assets/40567c9d-fb98-4b36-a654-296b77029e79"/>
     </td>
     <td width="50%">
       <img src="https://github.com/user-attachments/assets/2fb51306-9cce-4379-809c-d766634b4bd7" />
@@ -134,7 +134,7 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
   </tr>
   <tr>
     <td colspan="2">
-      <img src="https://github.com/user-attachments/assets/40567c9d-fb98-4b36-a654-296b77029e79" width="50%" />
+      <img src="https://github.com/user-attachments/assets/8e6b79c8-6f22-4ada-86bf-83b8ad63b8a9"  width="50%" />
     </td>
   </tr>
 </table>
@@ -159,7 +159,7 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 <table>
   <tr>
     <td width="50%">
-      <img src="https://github.com/user-attachments/assets/fda93aca-849c-41be-b630-0c180f46fd84" />
+      <img src="https://github.com/user-attachments/assets/88ad4c05-981e-4afa-b00e-0136a9a32fcf" />
     </td>
     <td width="50%">
       <img src="https://github.com/user-attachments/assets/7f192583-4a4d-4a62-b203-15684f45a10d" />
@@ -167,7 +167,7 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
   </tr>
   <tr>
     <td colspan="2">
-      <img src="https://github.com/user-attachments/assets/88ad4c05-981e-4afa-b00e-0136a9a32fcf" width="50%" />
+      <img src="https://github.com/user-attachments/assets/fda93aca-849c-41be-b630-0c180f46fd84" width="50%" />
     </td>
   </tr>
 </table>
@@ -226,7 +226,7 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 <table>
   <tr>
     <td width="50%">
-      <img src="https://github.com/user-attachments/assets/c6e81e97-ffe9-44df-bb23-7945cc67274c" />
+      <img src="https://github.com/user-attachments/assets/4c0e1c42-32cc-43f2-b04c-5f4ccd8954c7" />
     </td>
     <td width="50%">
       <img src="https://github.com/user-attachments/assets/9950533c-5016-4bc1-af78-5b615afaa054" />
@@ -237,7 +237,7 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
       <img src="https://github.com/user-attachments/assets/a293de97-e62f-4c6e-85ea-ce53548555e0" />
     </td>
     <td width="50%">
-      <img src="https://github.com/user-attachments/assets/4c0e1c42-32cc-43f2-b04c-5f4ccd8954c7" />
+      <img src="https://github.com/user-attachments/assets/c6e81e97-ffe9-44df-bb23-7945cc67274c" />
     </td>
   </tr>
 </table>
