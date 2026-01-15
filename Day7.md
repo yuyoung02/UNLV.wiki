@@ -39,7 +39,7 @@ The M5Core2 was used as an embedded edge device to directly capture real-world a
 
 The `.wav` format preserves raw waveform data and sampling rate information, making it suitable for FFT, spectrogram, and MFCC analysis.
 
-![IMG_4655](https://github.com/user-attachments/assets/e008c12e-11de-4583-9464-a1695646f9be)
+<img src="https://github.com/user-attachments/assets/e008c12e-11de-4583-9464-a1695646f9be" width="80%">
 
 ---
 
