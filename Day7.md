@@ -13,3 +13,16 @@ lowpass
 highpass
 <img width="850" height="547" alt="image" src="https://github.com/user-attachments/assets/68e7b21c-261f-4217-a9da-dc4e8a8887a2" />
 <img width="821" height="547" alt="image" src="https://github.com/user-attachments/assets/95cc91b3-53e7-42b8-b683-52b4cde8f6ea" />
+
+audio analysis
+<img width="1389" height="790" alt="image" src="https://github.com/user-attachments/assets/fda846be-0d8e-4908-ad1f-fe62ab49372c" />
+
+
+mfcc_display
+--- Audio Characteristics for rec_4648.wav ---
+Sample Rate (SR):   16000 Hz
+Duration:           8.5760 seconds
+Total Samples:      137216
+Shape:              (137216,)
+----------------------------------------
+<img width="1189" height="790" alt="image" src="https://github.com/user-attachments/assets/c52ffbe5-3866-4bf1-bc84-3c278d7813bc" />
