@@ -125,7 +125,7 @@ This reflects intentional motion patterns during data acquisition.
 
 ## 5. Discussion
 - The BMI160 sensor provides stable and reliable IMU data when proper unit conversion and fusion are applied.
-- Madgwick filtering enables accurate orientation estimation without magnetometer input.
+- Madgwick filtering provides stable short-term orientation estimation using only accelerometer and gyroscope data, though yaw may drift over time without a magnetometer.
 - Rule-based motion classification is computationally lightweight and suitable for embedded systems.
 - However, it lacks the ability to distinguish fine-grained gestures compared to machine learning–based approaches.
 
