@@ -27,9 +27,6 @@ In today’s class, we collected motion data using the **IMU (accelerometer + gy
   - `walking`, `circle`, `handShaking`, `updown`, `turnover`
 
 **Raw/Smoothed data files (saved as CSV)**
-<img src="https://github.com/user-attachments/assets/e008c12e-11de-4583-9464-a1695646f9be" style="width:100%; height:auto;"/>
-
-(Example snapshot of data collection setup)
 <img src="https://github.com/user-attachments/assets/115e0244-ec04-4092-8444-7c9068595be9" style="width:100%; height:auto;"/>
 
 ---
@@ -71,16 +68,10 @@ Five different classifiers were trained and evaluated on the same dataset and sp
 - **Too simple decision boundary**: relies on 1–2 features to separate 5 motions.
 - **High bias**: ignores most of the 45D feature space → cannot distinguish similar hand motions.
 
-(Visual outputs you included)
-<table>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/2c72427a-5bbb-4090-8998-faedf53e2283" width="100%"></td>
-    <td><img src="https://github.com/user-attachments/assets/1c131903-71a9-4fea-8485-a1cafbbf38bc" width="100%"></td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/80e655f2-8a5d-493c-a6fa-26ba83fe48fc" width="100%"></td>
-  </tr>
-</table>
+**Figures**
+<img width=100% alt="decision_tree_dt" src="https://github.com/user-attachments/assets/abee44ef-177d-47a2-b61c-59557a910670" />
+<img width=100% alt="logloss_dt_vs_depth" src="https://github.com/user-attachments/assets/84da7ecc-f9c5-4d82-a7ca-0177f9c62f8e" />
+<img width=100% alt="roc_auc_dt_test" src="https://github.com/user-attachments/assets/40550690-0fcf-43e8-9b01-9c11aba60622" />
 
 ---
 
