@@ -66,7 +66,7 @@ The recorded audio file was analyzed using Librosa to understand its basic prope
 
 ### 4.1 Waveform and Spectrogram
 
-<img width="1389" height="790" alt="Waveform and Spectrogram" src="https://github.com/user-attachments/assets/fda846be-0d8e-4908-ad1f-fe62ab49372c" />
+<img width=100% alt="Waveform and Spectrogram" src="https://github.com/user-attachments/assets/fda846be-0d8e-4908-ad1f-fe62ab49372c" />
 
 **Interpretation**
 - The waveform shows alternating regions of silence and sound activity.
@@ -82,10 +82,10 @@ To analyze frequency characteristics more precisely, digital filters were applie
 ### 5.1 Band-pass Filter
 
 **FFT Result**
-<img width="850" height="547" alt="Bandpass FFT" src="https://github.com/user-attachments/assets/7118ea03-bc89-4038-ad89-c97adf15f907" />
+<img width=100% alt="Bandpass FFT" src="https://github.com/user-attachments/assets/7118ea03-bc89-4038-ad89-c97adf15f907" />
 
 **Spectrogram Result**
-<img width="821" height="547" alt="Bandpass Spectrogram" src="https://github.com/user-attachments/assets/672efb85-6ff9-4dda-bd10-41b9611b0b2b" />
+<img width=100% alt="Bandpass Spectrogram" src="https://github.com/user-attachments/assets/672efb85-6ff9-4dda-bd10-41b9611b0b2b" />
 
 **Interpretation**
 - Frequency energy is concentrated within a specific band.
@@ -97,10 +97,10 @@ To analyze frequency characteristics more precisely, digital filters were applie
 ### 5.2 Low-pass Filter
 
 **FFT Result**
-<img width="850" height="547" alt="Lowpass FFT" src="https://github.com/user-attachments/assets/b8b88fd0-1b3d-4f7b-b9f2-bdeec1fdde03" />
+<img width=100% alt="Lowpass FFT" src="https://github.com/user-attachments/assets/b8b88fd0-1b3d-4f7b-b9f2-bdeec1fdde03" />
 
 **Spectrogram Result**
-<img width="821" height="547" alt="Lowpass Spectrogram" src="https://github.com/user-attachments/assets/36e82aee-28aa-406f-99cd-461d54b5d91e" />
+<img width=100% alt="Lowpass Spectrogram" src="https://github.com/user-attachments/assets/36e82aee-28aa-406f-99cd-461d54b5d91e" />
 
 **Interpretation**
 - Low-frequency components dominate the signal.
@@ -112,7 +112,7 @@ To analyze frequency characteristics more precisely, digital filters were applie
 ### 5.3 High-pass Filter
 
 **FFT Result**
-<img width="850" height="547" alt="Highpass FFT" src="https://github.com/user-attachments/assets/68e7b21c-261f-4217-a9da-dc4e8a8887a2" />
+<img width=100% alt="Highpass FFT" src="https://github.com/user-attachments/assets/68e7b21c-261f-4217-a9da-dc4e8a8887a2" />
 
 **Spectrogram Result**
 <img width="821" height="547" alt="Highpass Spectrogram" src="https://github.com/user-attachments/assets/95cc91b3-53e7-42b8-b683-52b4cde8f6ea" />
@@ -136,7 +136,7 @@ MFCCs are compact features that represent the spectral envelope of audio signals
 
 ### 6.2 MFCC Visualization
 
-<img width="1189" height="790" alt="MFCC Spectrogram" src="https://github.com/user-attachments/assets/c52ffbe5-3866-4bf1-bc84-3c278d7813bc" />
+<img width=100% alt="MFCC Spectrogram" src="https://github.com/user-attachments/assets/c52ffbe5-3866-4bf1-bc84-3c278d7813bc" />
 
 **Interpretation**
 - MFCCs show how spectral features evolve over time.
@@ -169,21 +169,4 @@ Using audio data recorded with **M5Stack Core2**, multiple signal analysis techn
 These techniques form a complete pipeline for **audio-based embedded ML systems**.
 
 ---
-
-## 9. Tools Used
-
-- M5Stack Core2  
-- Python  
-- Librosa  
-- NumPy  
-- SciPy  
-- Matplotlib  
-
----
-
-## 10. Future Work
-
-- Train an audio classification model using MFCC features.
-- Deploy the trained model on embedded hardware.
-- Extend the system to real-time audio inference.
 
