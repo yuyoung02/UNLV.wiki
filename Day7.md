@@ -1,3 +1,7 @@
+BMI160 sensor
+<img width="2083" height="1770" alt="bmi160_fusion_20260115_074626_analysis" src="https://github.com/user-attachments/assets/3a1aa9d7-8e03-49fe-8faf-d440cd80404a" />
+
+
 bandpass
 <img width="850" height="547" alt="image" src="https://github.com/user-attachments/assets/7118ea03-bc89-4038-ad89-c97adf15f907" />
 <img width="821" height="547" alt="image" src="https://github.com/user-attachments/assets/672efb85-6ff9-4dda-bd10-41b9611b0b2b" />
