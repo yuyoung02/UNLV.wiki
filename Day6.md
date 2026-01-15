@@ -123,9 +123,21 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 - Also provides interpretability via feature importance / tree visualization.
 
 **Figures**
-<img  width=50% src="https://github.com/user-attachments/assets/8e6b79c8-6f22-4ada-86bf-83b8ad63b8a9" />
-<img  width=50% src="https://github.com/user-attachments/assets/2fb51306-9cce-4379-809c-d766634b4bd7"/>
-<img  width=50% src="https://github.com/user-attachments/assets/40567c9d-fb98-4b36-a654-296b77029e79"/>
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/8e6b79c8-6f22-4ada-86bf-83b8ad63b8a9" />
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/2fb51306-9cce-4379-809c-d766634b4bd7" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="https://github.com/user-attachments/assets/40567c9d-fb98-4b36-a654-296b77029e79" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -144,9 +156,21 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 - Works especially well when classes are separable in feature space.
 
 **Figures**
-<img width=50% src="https://github.com/user-attachments/assets/fda93aca-849c-41be-b630-0c180f46fd84"/>
-<img width=50% src="https://github.com/user-attachments/assets/7f192583-4a4d-4a62-b203-15684f45a10d"/>
-<img width=50% src="https://github.com/user-attachments/assets/88ad4c05-981e-4afa-b00e-0136a9a32fcf"width=50%/>
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/fda93aca-849c-41be-b630-0c180f46fd84" />
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/7f192583-4a4d-4a62-b203-15684f45a10d" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="https://github.com/user-attachments/assets/88ad4c05-981e-4afa-b00e-0136a9a32fcf" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -165,9 +189,21 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 - Shows near-perfect ROC-AUC → strong separation among classes.
 
 **Figures**
-<img width=50% src="https://github.com/user-attachments/assets/973fd3a9-adbf-42cb-ab21-78e5276f7d1e"/>
-<img width=50% src="https://github.com/user-attachments/assets/a7ff5bfb-78b3-46fc-9685-6fc66ce0faf6"/>
-<img width=50% src="https://github.com/user-attachments/assets/bb99981c-6382-4acc-a56c-d5b9341b73df"/>
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/973fd3a9-adbf-42cb-ab21-78e5276f7d1e" />
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/a7ff5bfb-78b3-46fc-9685-6fc66ce0faf6" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="https://github.com/user-attachments/assets/bb99981c-6382-4acc-a56c-d5b9341b73df" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -187,10 +223,24 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
 - Training dynamics (log-loss curve) helps explain where the best epoch occurred.
 
 **Figures**
-<img width=50% src="https://github.com/user-attachments/assets/c6e81e97-ffe9-44df-bb23-7945cc67274c"/>
-<img width=50% src="https://github.com/user-attachments/assets/9950533c-5016-4bc1-af78-5b615afaa054"/>
-<img width=50% src="https://github.com/user-attachments/assets/a293de97-e62f-4c6e-85ea-ce53548555e0"/>
-<img width=50% src="https://github.com/user-attachments/assets/4c0e1c42-32cc-43f2-b04c-5f4ccd8954c7"/>
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/c6e81e97-ffe9-44df-bb23-7945cc67274c" />
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/9950533c-5016-4bc1-af78-5b615afaa054" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/a293de97-e62f-4c6e-85ea-ce53548555e0" />
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/4c0e1c42-32cc-43f2-b04c-5f4ccd8954c7" />
+    </td>
+  </tr>
+</table>
 
 ---
 
