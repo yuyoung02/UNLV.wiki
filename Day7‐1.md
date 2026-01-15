@@ -69,9 +69,7 @@ This classifier is threshold-based and designed for interpretability rather than
 ---
 
 ### 3.4 Logged Dataset
-The fused dataset was saved as: 
-
-
+The fused dataset was saved as: [Raw Data (.csv)](https://github.com/yuyoung02/UNLV/tree/main/20260114/bmi/raw%20data)
 
 Each row includes:
 - Timestamp
