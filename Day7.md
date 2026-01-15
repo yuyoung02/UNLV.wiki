@@ -146,7 +146,17 @@ MFCCs are compact features that represent the spectral envelope of audio signals
 
 ---
 
-## 7. Overall Comparison
+## 7. Result Summary
+
+- The waveform shows when sound events occur.
+- The spectrogram and FFT reveal dominant frequency components.
+- Band-pass filtering removes unnecessary noise and preserves key audio features.
+- MFCC provides a compact and machine-learning-friendly representation of sound.
+- This pipeline converts raw audio into meaningful features suitable for embedded ML.
+
+---
+
+## 8. Overall Comparison
 
 | Method | Domain | Purpose |
 |------|------|--------|
@@ -157,7 +167,7 @@ MFCCs are compact features that represent the spectral envelope of audio signals
 
 ---
 
-## 8. Conclusion
+## 9. Conclusion
 
 Using audio data recorded with **M5Stack Core2**, multiple signal analysis techniques were applied:
 
