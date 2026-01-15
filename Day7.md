@@ -41,6 +41,10 @@ The `.wav` format preserves raw waveform data and sampling rate information, mak
 
 <img src="https://github.com/user-attachments/assets/e008c12e-11de-4583-9464-a1695646f9be" width="80%">
 
+**Raw Data** :
+
+[Raw Data](https://github.com/yuyoung02/UNLV/tree/main/20260114/inmp441/raw%20data)
+
 ---
 
 ## 3. Audio Characteristics Analysis
