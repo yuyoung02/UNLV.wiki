@@ -69,9 +69,22 @@ Five different classifiers were trained and evaluated on the same dataset and sp
 - **High bias**: ignores most of the 45D feature space → cannot distinguish similar hand motions.
 
 **Figures**
-<img width=50% alt="logloss_dt_vs_depth" src="https://github.com/user-attachments/assets/84da7ecc-f9c5-4d82-a7ca-0177f9c62f8e" />
-<img width=50% alt="roc_auc_dt_test" src="https://github.com/user-attachments/assets/40550690-0fcf-43e8-9b01-9c11aba60622" />
-<img width=100% alt="decision_tree_dt" src="https://github.com/user-attachments/assets/abee44ef-177d-47a2-b61c-59557a910670" />
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/84da7ecc-f9c5-4d82-a7ca-0177f9c62f8e" />
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/40550690-0fcf-43e8-9b01-9c11aba60622" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="https://github.com/user-attachments/assets/abee44ef-177d-47a2-b61c-59557a910670" width="100%" />
+    </td>
+  </tr>
+</table>
+
 
 ---
 
