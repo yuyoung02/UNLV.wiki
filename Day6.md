@@ -1,4 +1,4 @@
-# Report on Wiki – IMU Motion Classification (M5Core2)
+# IMU Motion Classification (M5Core2)
 
 ## 1. What was completed in today’s class?
 
@@ -173,7 +173,7 @@ Therefore, the low performance of the Decision Tree is partly due to the **imbal
   </tr>
   <tr>
     <td colspan="2">
-      <img src="https://github.com/user-attachments/assets/fda93aca-849c-41be-b630-0c180f46fd84" width="50%" />
+      <img src="https://github.com/user-attachments/assets/fda93aca-849c-41be-b630-0c180f46fd84" width="80%" />
     </td>
   </tr>
 </table>
