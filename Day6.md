@@ -37,20 +37,34 @@ Five different classifiers were evaluated and compared.
 ### 3.2 Random Forest
 * **Analysis**: Optimized using a combination of 200 estimators and a depth of 8. Features like `ay_max` and `pitch_max` served as key indicators.
 * **Result**: Demonstrated very stable performance with **95.2%** accuracy.
+<img width="1280" height="960" alt="logloss_rf_sweep" src="https://github.com/user-attachments/assets/40567c9d-fb98-4b36-a654-296b77029e79" />
+<img width="4400" height="2000" alt="one_tree_rf" src="https://github.com/user-attachments/assets/8e6b79c8-6f22-4ada-86bf-83b8ad63b8a9" />
+<img width="1280" height="960" alt="roc_auc_rf_test" src="https://github.com/user-attachments/assets/2fb51306-9cce-4379-809c-d766634b4bd7" />
+
 
 ### 3.3 SVM (Support Vector Machine)
 * **Analysis**: Used an RBF kernel with optimal parameters $C=10$ and $gamma='scale'$ to form the decision boundary.
 * **Result**: Recorded **95.2%** accuracy, performing on par with Random Forest.
+<img width="1600" height="1200" alt="decision_regions_svm_pca_svm" src="https://github.com/user-attachments/assets/fda93aca-849c-41be-b630-0c180f46fd84" />
+<img width="1400" height="800" alt="logloss_svm_heatmap" src="https://github.com/user-attachments/assets/7f192583-4a4d-4a62-b203-15684f45a10d" />
+<img width="1280" height="960" alt="roc_auc_svm_test" src="https://github.com/user-attachments/assets/88ad4c05-981e-4afa-b00e-0136a9a32fcf" />
 
 ### 3.4 MLP NN (Multi-Layer Perceptron)
 * **Analysis**: Trained on 45 inputs to learn complex non-linear patterns. Achieved an AUC of 1.0 across all classes, showing perfect separation.
 * **Result**: Recorded the highest accuracy of **99.6%**.
+<img width="1000" height="800" alt="architecture_visualization_mlp" src="https://github.com/user-attachments/assets/973fd3a9-adbf-42cb-ab21-78e5276f7d1e" />
+<img width="1000" height="600" alt="log_loss_curve_mlp" src="https://github.com/user-attachments/assets/a7ff5bfb-78b3-46fc-9685-6fc66ce0faf6" />
+<img width="1000" height="800" alt="roc_auc_curve_mlp" src="https://github.com/user-attachments/assets/bb99981c-6382-4acc-a56c-d5b9341b73df" />
 
 
 
 ### 3.5 MLPBP NN (MLP with Backpropagation)
 * **Analysis**: Reached optimal loss at epoch 116. High performance was achieved, though minor confusion occurred between specific hand motions like 'turnover' and 'updown'.
 * **Result**: Recorded **94.2%** accuracy.
+<img width="2000" height="800" alt="first_layer_weights_mlpBP" src="https://github.com/user-attachments/assets/c6e81e97-ffe9-44df-bb23-7945cc67274c" />
+<img width="1280" height="960" alt="logloss_mlpBP_epochs" src="https://github.com/user-attachments/assets/9950533c-5016-4bc1-af78-5b615afaa054" />
+<img width="1800" height="800" alt="mlpBP_architecture_mlpBP" src="https://github.com/user-attachments/assets/a293de97-e62f-4c6e-85ea-ce53548555e0" />
+<img width="1280" height="960" alt="roc_auc_mlpBP_test" src="https://github.com/user-attachments/assets/4c0e1c42-32cc-43f2-b04c-5f4ccd8954c7" />
 
 ---
 
