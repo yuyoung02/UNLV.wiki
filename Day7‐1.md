@@ -11,7 +11,7 @@ Additionally, a simple rule-based motion classification was applied to analyze m
 - **Platform**: Raspberry Pi  
 - **IMU Sensor**: Bosch BMI160  
 - **Communication**: I2C (`0x69`)  
-- **Sampling Rate**: ~100 Hz (`sleep(0.01)`)  
+- **Sampling Rate**: approximately 100 Hz (software-timed)
 - **Sensors Used**:
   - 3-axis Accelerometer
   - 3-axis Gyroscope
@@ -115,7 +115,7 @@ The recorded dataset was analyzed using a Python-based visualization script.
 
 ### 4.5 Motion Distribution
 The motion distribution indicates:
-- **Fast motion**: dominant portion of the recording
+- **Fast motion**: dominates due to intentional user movement during data acquisition
 - **Slow motion**: moderate portion
 - **Unknown**: minimal portion (initial window warm-up)
 
