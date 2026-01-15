@@ -1,4 +1,4 @@
-# Report on Wiki – Microphone Audio Signal Analysis
+# Microphone Audio Signal Analysis
 
 ## 1. What was completed in today’s class?
 
