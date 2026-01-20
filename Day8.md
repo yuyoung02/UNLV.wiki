@@ -1,5 +1,4 @@
-# Task 5 – MQTT-Based Temperature & Humidity Data Pipeline  
-**Team Name: Team9 / Team9_no**
+# MQTT-Based Temperature & Humidity Data Pipeline  
 
 ---
 
