@@ -221,7 +221,7 @@ In Remote Subscriber:
 
 ---
 
-## 8. Updated Results and Discussion
+## 8. Results and Discussion
 
 The successful execution of both **Team9** and **Team9_no** publishers confirmed that the system supports multi-device integration without any modification to the subscriber logic.
 
