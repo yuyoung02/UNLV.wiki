@@ -144,7 +144,7 @@ The Python-based MQTT subscriber performs the following tasks:
   - Displaying data in a table format on the terminal
   - Saving raw sensor data to a CSV file
 
-[Raw Data](url)
+[Raw Data](https://github.com/yuyoung02/UNLV/tree/main/20260115/raw_data)
 
 ---
 
