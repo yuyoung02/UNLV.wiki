@@ -23,9 +23,9 @@ and to directly construct a realistic IoT data flow consisting of
 
 | Device | Role |
 |---|---|
-| M5Stack Core2 | Measures temperature and humidity using the AHT20 sensor and publishes data via MQTT |
-| Raspberry Pi | Runs the MQTT broker and Python subscriber |
-| Instructor PC | Monitors real-time MQTT data through the broker |
+| M5Stack Core2 | Measures temperature and humidity using the AHT20 sensor and publishes data as an MQTT publisher |
+| Raspberry Pi Zero W | Acts as a local sensor node with the PCT2075 temperature sensor and also runs a local MQTT subscriber |
+| Instructor PC | Runs a remote (central) MQTT subscriber to monitor real-time data from multiple publishers |
 
 ---
 
@@ -34,38 +34,59 @@ and to directly construct a realistic IoT data flow consisting of
 | Component | Technology |
 |---|---|
 | Embedded Firmware | Arduino + M5Unified |
-| Sensor Interface | Adafruit AHTX0 |
+| Sensor Interface (M5Core2) | Adafruit AHTX0 (AHT20) |
+| Sensor Interface (Raspberry Pi) | PCT2075 (I2C Temperature Sensor) |
 | Messaging Protocol | MQTT (Mosquitto) |
-| Server-side Subscriber | Python + paho-mqtt |
+| Subscriber Implementation | Python + paho-mqtt |
 | Data Storage | CSV file |
 
 ---
 
 ## 3. Overall Data Flow (Publish–Subscribe Model)
 
-This lab is a hands-on implementation of the **MQTT Publish–Subscribe architecture**.
+This lab is a hands-on implementation of the **MQTT Publish–Subscribe architecture**,  
+supporting multiple publishers and subscribers within the same system.
 
-1. **M5Core2 (Publisher)**
+1. **M5Core2 Publisher (Team9)**
    - Measures temperature and humidity using the AHT20 sensor
    - Formats sensor readings as JSON data
    - Publishes data to the MQTT topic `lab/temphum`
    - Includes the team identifier (`Team9`) as a location field
 
-2. **MQTT Broker**
+2. **Raspberry Pi Publisher (Team9_no)**
+   - Measures temperature using the PCT2075 sensor via the I2C interface
+   - Publishes temperature data to the same MQTT topic
+   - Uses a different device identifier (`Team9_no`) to distinguish the data source
+
+3. **MQTT Broker**
    - Runs on the instructor’s PC or Raspberry Pi
-   - Receives published messages and distributes them to subscribers
+   - Receives published messages from multiple sensor nodes
+   - Distributes messages to all subscribed clients
    - Decouples publishers and subscribers
 
-3. **Python MQTT Subscriber**
+4. **Python MQTT Subscribers**
+   - Local subscriber: runs on the Raspberry Pi for development and verification
+   - Remote subscriber: runs on the instructor’s PC for centralized monitoring
    - Subscribes to the topic `lab/temphum`
    - Displays received data in real time on the terminal
    - Stores raw data in a CSV file
 
-This structure confirms that the system follows a true **Publish–Subscribe communication model**.
+This structure confirms that the system follows a true **Publish–Subscribe communication model**  
+with support for **multi-publisher and multi-subscriber IoT environments**.
+
+---
 
 ### 3.1 Data Collection (AHT20 & PCT2075)
 
+**AHT20 Sensor (M5Stack Core2)**  
+- Measures temperature and humidity  
+- Acts as an embedded sensor node publisher  
+
 ![IMG_4683](https://github.com/user-attachments/assets/cd7f278a-3426-4d8f-998e-42425904d3cd)
+
+**PCT2075 Sensor (Raspberry Pi Zero W)**  
+- Measures temperature only  
+- Acts as a Raspberry Pi–based local sensor publisher  
 
 ![IMG_4704](https://github.com/user-attachments/assets/fb43aaae-6607-46fb-a257-d7fdc45112e3)
 
