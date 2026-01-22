@@ -85,6 +85,7 @@ To ensure dependency isolation and reproducibility, a dedicated Python virtual e
 ### Python venv (macOS)
 
 `python3 -m venv UAV`
+
 `source UAV/bin/activate`
 
 ---
@@ -92,6 +93,7 @@ To ensure dependency isolation and reproducibility, a dedicated Python virtual e
 ## Conda Environment (macOS)
 
 `conda create --name UAV python=3.9`
+
 `conda activate UAV`
 
 ---
@@ -138,6 +140,7 @@ OpenCV’s `VideoWriter` requires exact frame size matching; even a **1-pixel di
 
 **Solution (Resolved on Day 11):**  
 `width = 960, height = 720`
+
 `frame = cv2.resize(frame, (width, height))`  
 
 This ensured that all frames matched the expected resolution exactly.
