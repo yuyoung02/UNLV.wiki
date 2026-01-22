@@ -71,7 +71,7 @@ Five distinct audio event classes were defined:
 
 Each class contains **three raw audio recordings** captured using the USB microphone.
 
-[Raw Dataset](20260116/day9/dataset)
+[Raw Dataset](https://github.com/yuyoung02/UNLV/tree/main/20260116/day9/dataset)
 
 ---
 
