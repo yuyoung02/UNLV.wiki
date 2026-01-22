@@ -139,9 +139,9 @@ During actual flight, the drone sometimes transmitted frames with **slightly dif
 OpenCV’s `VideoWriter` requires exact frame size matching; even a **1-pixel difference** causes it to stop recording and raise a failure.
 
 **Solution (Resolved on Day 11):**  
-`width = 960, height = 720`
+To guarantee consistency, the output video resolution was **explicitly fixed to width = 960 and height = 720**, and every incoming frame was resized accordingly:
 
-`frame = cv2.resize(frame, (width, height))`  
+`frame = cv2.resize(frame, (960, 720))`
 
 This ensured that all frames matched the expected resolution exactly.
 
@@ -152,22 +152,38 @@ Occasionally, frames from the Tello drone were not in the expected `uint8` forma
 When frames arrive as floating-point data or in a non-standard color encoding, OpenCV may fail to write them.
 
 **Solution (Resolved on Day 11):**  
-`frame = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)`  
+A color conversion step was added to normalize the frame format:
 
-This step normalized the frame data into a standard format compatible with OpenCV.
+`frame = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)`
+
+This ensured that all frames were converted into a standard image format compatible with OpenCV.
+
+---
+
+#### 3. Video Codec Compatibility Issue (macOS)
+Another cause of the recording failure on **macOS** was related to **video codec incompatibility**.  
+The initial implementation used the default `mp4v` codec, which proved unstable on the MacBook environment and occasionally caused frame write failures.
+
+**Solution (Resolved on Day 11):**  
+The video codec was changed to a more stable and widely supported format on macOS by explicitly setting the FourCC code to **XVID** and switching the output file format to `.avi`:
+
+`fourcc = cv2.VideoWriter_fourcc(*'XVID')`  
+`video_writer = cv2.VideoWriter('tello_flight.avi', fourcc, 30, (width, height))`
+
+This change significantly improved recording stability on macOS and prevented codec-related write errors.
 
 ---
 
 ## Final Outcome
-After applying both fixes—**forced frame resizing** and **color/data type normalization**—the video recording process functioned correctly.  
+After applying all fixes—**explicit resolution enforcement (960×720)**, **color/data type normalization**, and **macOS-stable codec selection (XVID)**—the video recording process functioned correctly.  
 The drone’s flight video was successfully saved without triggering the **Failed to write frame** error.
 
 ---
 
 ## Conclusion
 This project demonstrated both the accessibility and limitations of Tello drone video streaming.  
-Reliable video recording requires strict control over frame size and data format.  
-Through systematic debugging and refinement, these issues were resolved, emphasizing the importance of data consistency in real-time embedded vision systems.
+Reliable video recording requires strict control over frame size, data format, and codec compatibility—especially on macOS.  
+Through systematic debugging and refinement, these issues were resolved, emphasizing the importance of data consistency and platform-aware configuration in real-time embedded vision systems.
 
 ---
 
