@@ -141,7 +141,9 @@ OpenCV’s `VideoWriter` requires exact frame size matching; even a **1-pixel di
 **Solution (Resolved on Day 11):**  
 To guarantee consistency, the output video resolution was **explicitly fixed to width = 960 and height = 720**, and every incoming frame was resized accordingly:
 
-`frame = cv2.resize(frame, (960, 720))`
+`width, height = 960, 720`
+
+`frame_resized = cv2.resize(frame_bgr, (width, height))`
 
 This ensured that all frames matched the expected resolution exactly.
 
