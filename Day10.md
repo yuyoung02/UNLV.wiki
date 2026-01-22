@@ -1,5 +1,4 @@
-# UNLV Embedded AI & ML  
-## Tello Drone Control & Video Streaming Report
+# Tello Drone Control & Video Streaming
 
 ---
 
